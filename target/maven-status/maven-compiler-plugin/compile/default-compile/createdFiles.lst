@@ -1,0 +1,6 @@
+org/itson/api_matchmaker_galindocarlos/DTOS/ProfileDTO.class
+org/itson/api_matchmaker_galindocarlos/API/PerfilesResource.class
+org/itson/api_matchmaker_galindocarlos/JakartaRestConfiguration.class
+org/itson/api_matchmaker_galindocarlos/repos/ProfileRepo.class
+org/itson/api_matchmaker_galindocarlos/util/ConexionBD.class
+org/itson/api_matchmaker_galindocarlos/resources/JakartaEE10Resource.class
